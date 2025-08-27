@@ -1,0 +1,45 @@
+<section class="hero-scene">
+  <div class="hero-wrap">
+    <img class="hero-img" src="/images/hero-connexion.jpg" alt="Photo de présentation de la connexion">
+    <div class="hero-cover d-flex align-items-center justify-content-center text-center">
+      <div class="hero-content">
+    <h1 class="mb-4 text-center text-white">Connexion</h1>
+
+    <!-- Alerte succès/erreur -->
+    <div id="login-alert" class="alert d-none" role="alert" aria-live="polite"></div>
+
+    <form id="login-form" class="needs-validation" novalidate>
+      <div class="mb-3 text-white">
+        <label for="email" class="form-label">E-mail</label>
+        <input type="email" class="form-control" id="email" name="email" required autocomplete="username">
+        <div class="invalid-feedback">Saisissez une adresse e-mail valide.</div>
+      </div>
+
+      <!-- Mot de passe -->
+    <div class="col-md-12 position-relative text-white">
+          <label for="signup-pass" class="form-label">Mot de passe</label>
+          <input type="password" id="signup-pass" class="form-control pe-5" required minlength="8" autocomplete="new-password">
+    </div>
+
+
+      <!-- Options -->
+      <div class="d-flex justify-content-between align-items-center mb-3 text-white">
+        <div class="form-check">
+        <input class="form-check-input mt-2" type="checkbox" id="remember">
+          <label class="form-check-label mt-1" for="remember">Se souvenir de moi</label>
+        </div>
+        <a href="#" class="small opacity-75" tabindex="-1">Oublié ?</a>
+      </div>
+
+      <!-- Bouton -->
+      <div class="d-grid">
+        <button class="btn btn-secondary" type="submit">Se connecter</button>
+      </div>
+    </form>
+
+    <!-- Lien inscription -->
+    <p class="text-center mt-3 mb-0 opacity-75 text-white">
+      Pas encore de compte ? <a href="inscription" class="link-light">Créez le vôtre</a>
+    </p>
+  </div>
+</section>

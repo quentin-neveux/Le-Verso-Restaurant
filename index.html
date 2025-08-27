@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Le Verso - Restaurant</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/bootstrap.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./js/bootstrap.bundle.min.js" defer></script>
+  <script type="module" src="./Router/router.js" defer></script>
+</head>
+
+<body>
+  <!-- Navbar Bootstrap -->
+  <nav class="navbar navbar-expand-lg sticky-top navbar-dark bg-dark">
+    <div class="container d-flex align-items-center">
+      <a class="navbar-brand text-white fw-bold me-4" href="/" data-link><h2>Le Verso</h2></a>
+
+      <!-- Burger -->
+      <button class="navbar-toggler ms-auto ms-sm-0" type="button"
+              data-bs-toggle="collapse" data-bs-target="#navbarNav"
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Zone repliable -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav mb-2 mb-lg-0 align-items-center">
+          <li class="nav-item mx-3">
+            <a class="nav-link text-white text-center" href="/reserver" data-link>Réserver</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-white text-center" href="/carte" data-link>La carte</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-white text-center" href="/cave" data-link>La cave</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-white text-center" href="/galerie" data-link>Galerie</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-white text-center" href="/contact" data-link>Contact</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link text-white text-center" href="/connexion" data-link>Connexion</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Zone d’injection -->
+  <main id="main-page">
+    <!-- Les pages seront injectées ici -->
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light pt-3 pb-3">
+    <div class="container">
+      <div class="row gy-3 align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <h5 class="mb-2">
+            <a href="/" data-link class="text-secondary text-decoration-none">Le Verso</a>
+          </h5>
+          <p class="small mb-1">25 Rue des Pieds-Palmés, 74000 Annecy</p>
+          <p class="small mb-1">Tous les jours · 07h à 02h</p>
+          <p class="small mb-0">Service continu · 11h à 01h</p>
+        </div>
+
+        <!--Les icones sociales-->
+        <div class="col-md-6 text-center text-md-end">
+          <div class="d-flex flex-column align-items-center align-items-md-end">
+            <h6 class="text-uppercase small mb-2">Suivez-nous ici !</h6>
+            <div class="social-icons">
+<a href="https://www.facebook.com/" class="text-secondary fs-4 me-3" title="Facebook" target="_blank" rel="noopener">
+  <i class="bi bi-facebook"></i>
+</a>
+<a href="https://www.instagram.com/" class="text-secondary fs-4 me-3" title="Instagram" target="_blank" rel="noopener">
+  <i class="bi bi-instagram"></i>
+</a>
+<a href="https://www.twitter.com/" class="text-secondary fs-4" title="Twitter" target="_blank" rel="noopener">
+  <i class="bi bi-twitter"></i>
+</a>
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- <hr class="border-secondary mt-3 mb-2">
+      <p class="text-center small mb-0">&copy; 2025 Le Verso — Tous droits réservés</p> -->
+    </div>
+  </footer>
+  
+</body>
+</html>

@@ -1,0 +1,70 @@
+<section class="hero-scene">
+  <div class="hero-wrap">
+    <img class="hero-img" src="/images/hero-contact.jpg" alt="Le Verso">
+    <div class="hero-cover d-flex align-items-center justify-content-center text-center">
+      <div class="hero-content">
+    <h1 class="mb-4 text-center text-white">Contactez-nous</h1>
+
+    <!-- Alerte de confirmation -->
+    <div id="contact-alert" class="alert alert-success d-none" role="alert" aria-live="polite"></div>
+
+    <form id="contact-form" class="needs-validation" novalidate>
+
+      <div class="row g-3">
+        <!-- Nom -->
+        <div class="col-md-6 text-white">
+          <label for="name" class="form-label">Nom complet</label>
+          <input type="text" id="name" name="name" class="form-control" required>
+          <div class="invalid-feedback">Ton nom est requis.</div>
+        </div>
+
+        <!-- Email -->
+        <div class="col-md-6 text-white">
+          <label for="email" class="form-label">E-mail</label>
+          <input type="email" id="email" name="email" class="form-control" required>
+          <div class="invalid-feedback">Une adresse e-mail valide est requise.</div>
+        </div>
+
+        <!-- Sujet -->
+        <div class="col-12 text-white">
+  <label for="subject" class="form-label">Sujet</label>
+  <select id="subject" name="subject" class="form-select" required>
+    <option value="" selected disabled>Choisissez une option</option>
+    <option value="event">Privatiser / Événement</option>
+    <option value="oenologie">Œnologie</option>
+    <option value="partenariat">Partenariat</option>
+    <option value="autre">Autre...</option>
+  </select>
+  <div class="invalid-feedback">Merci de sélectionner un sujet.</div>
+</div>
+
+        </div>
+
+        <!-- Message -->
+        <div class="col-12 text-white">
+          <label for="message" class="form-label">Message</label>
+          <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+          <div class="invalid-feedback">Merci de saisir votre message.</div>
+        </div>
+
+        <!-- RGPD -->
+        <div class="col-12 mt-2 text-center text-white">
+          <div class="form-check d-inline-flex align-items-center justify-content-center">
+            <input class="form-check-input me-2" type="checkbox" id="rgpd" required>
+            <label class="form-check-label mb-0" for="rgpd">
+              J'accepte l'utilisation de mes données pour traiter ma demande.
+            </label>
+            <div class="invalid-feedback text-start w-100">
+              Merci d'accepter pour continuer.
+            </div>
+          </div>
+        </div>
+
+        <!-- Submit -->
+        <div class="col-12 text-center mt-3">
+          <button class="btn btn-secondary px-4" type="submit">Envoyer</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>

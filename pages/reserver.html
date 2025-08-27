@@ -1,0 +1,76 @@
+<section class="hero-scene">
+  <div class="hero-wrap">
+    <img class="hero-img" src="/images/hero-reserver.jpg" alt="Le Verso">
+    <div class="hero-cover d-flex align-items-center justify-content-center text-center">
+      <div class="hero-content">
+    <h1 class="mb-4 text-white">Réserver une table</h1>
+
+    <!-- Alerte de confirmation (gérée par JS) -->
+    <div id="reserve-alert" class="alert alert-success d-none" role="alert" aria-live="polite"></div>
+
+    <form id="reserve-form" class="needs-validation" novalidate>
+      <div class="row g-3">
+        <!-- Date / Heure / Convives -->
+        <div class="col-md-4 text-white">
+          <label for="date" class="form-label">Date</label>
+          <input type="date" id="date" name="date" class="form-control" required>
+          <div class="invalid-feedback">Choisissez une date.</div>
+        </div>
+
+        <div class="col-md-4 text-white">
+          <label for="time" class="form-label">Heure</label>
+          <input type="time" id="time" name="time" class="form-control" required>
+          <div class="invalid-feedback">Indiquez une heure.</div>
+        </div>
+
+        <div class="col-md-4 text-white">
+          <label for="guests" class="form-label">Convives</label>
+          <input type="number" id="guests" name="guests" class="form-control" min="2" max="" value="2" required>
+          <div class="invalid-feedback">2 convives minimum.</div>
+        </div>
+
+        <!-- Coordonnées -->
+        <div class="col-md-6 text-white">
+          <label for="name" class="form-label">Nom complet</label>
+          <input type="text" id="name" name="name" class="form-control" required>
+          <div class="invalid-feedback">Votre nom est requis.</div>
+        </div>
+
+        <div class="col-md-6 text-white">
+          <label for="phone" class="form-label">Téléphone</label>
+          <input type="tel" id="phone" name="phone" class="form-control" placeholder="+33..." required>
+          <div class="invalid-feedback">Un téléphone valide est requis.</div>
+        </div>
+
+        <div class="col-12 text-white">
+          <label for="email" class="form-label">E-mail</label>
+          <input type="email" id="email" name="email" class="form-control" placeholder="exemple@mail.com" required>
+          <div class="invalid-feedback">Adresse e-mail invalide.</div>
+        </div>
+
+        <!-- Notes -->
+        <div class="col-12 text-white">
+          <label for="notes" class="form-label">Demande particulière (optionnel)</label>
+          <textarea id="notes" name="notes" rows="3" class="form-control" placeholder="Allergies, événement, placement souhaité…"></textarea>
+        </div>
+
+        <!-- RGPD -->
+        <div class="col-12 mt-2 align-items-center text-white">
+  <div class="form-check d-flex ">
+    <input class="form-check-input me-2" type="checkbox" id="rgpd" required>
+    <label class="form-check-label mb-0" for="rgpd">
+      J'accepte l'utilisation de mes données pour traiter ma réservation.
+    </label>
+    <div class="invalid-feedback">Merci d'accepter pour continuer.</div>
+  </div>
+</div>
+
+
+        <!-- Submit -->
+        <div class="col-12 text-center mt-3">
+          <button class="btn btn-success px-4" type="submit">Envoyer la demande</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
